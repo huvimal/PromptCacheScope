@@ -1,0 +1,12 @@
+{
+  "number": 74,
+  "name": "PromptCacheScope",
+  "short": "Context-isolated caching",
+  "summary": "Bind exact cache keys to tenant, model, policy and scope, with explicit expiry checks.",
+  "scope": "Context-scoped exact response cache with fake clock. Tenant/scope must be trusted caller metadata; cache keys do not authenticate users or grant authorization.",
+  "skills": [
+    "Python",
+    "Data Processing",
+    "Software Testing"
+  ]
+}

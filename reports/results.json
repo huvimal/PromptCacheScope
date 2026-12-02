@@ -1,0 +1,52 @@
+{
+  "project": "PromptCacheScope",
+  "number": 74,
+  "status": "local_run_passed",
+  "timestamp_utc": "2026-12-02T08:05:01Z",
+  "duration_seconds": 0.1498243808746338,
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "Pillow": "13.0.0",
+    "torch": "2.10.0+cpu",
+    "transformers": "4.57.6",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "mcp": "2.3.0"
+  },
+  "source_sha256": {
+    "common.py": "f195b9f74b106fc8deb5aa2d5f220ffc308c53f4491f5b698328a393827f0702",
+    "experiment.py": "5a36e964224367efca85a7e1e6aadf7b1b06ffb93df46faa13c815fb81c85218",
+    "project.json": "7dec9283461652734396f5eb388a62e7f2f1c96a26c395549002f87ff9e6a769",
+    "requirements.txt": "33eb232b2ead4ffff0e3b1256e457b26477d2ea6eded746b44a2bbcb53463814",
+    "run.py": "87dce0e01f672499c6cf59c0de271ece93cb7a6f260c8d68ef9b6aa5a8698110"
+  },
+  "result": {
+    "context_cases": [
+      {
+        "changed_field": "tenant",
+        "hit": false
+      },
+      {
+        "changed_field": "model_revision",
+        "hit": false
+      },
+      {
+        "changed_field": "policy_revision",
+        "hit": false
+      },
+      {
+        "changed_field": "scope",
+        "hit": false
+      }
+    ],
+    "checks": [
+      "Within-TTL exact context hits",
+      "TTL expiry inclusive boundary misses"
+    ],
+    "scope": "Context-scoped exact response cache with fake clock. Tenant/scope must be trusted caller metadata; cache keys do not authenticate users or grant authorization."
+  },
+  "models_used": [],
+  "publication_note": "Local fixture checks passed, not independent validation or user approval. Review this run before publishing."
+}
